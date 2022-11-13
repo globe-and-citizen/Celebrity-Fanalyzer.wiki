@@ -75,10 +75,11 @@ Celebrity Fanalyzer is to be developed at a cost of approximately $100,000, self
 
 ## Ressources
 
-* Github repos 
-* Develop Link
+* Github repos [https://github.com/globe-and-citizen/Celebrity-Fanalyzer](https://github.com/globe-and-citizen/Celebrity-Fanalyzer)
+* Develop Link [https://celebrityfanalyzer.vercel.app/](https://celebrityfanalyzer.vercel.app/)
 * Figma design
 * Project structure
 
 ## FAQ
 
+[Comming soon]
