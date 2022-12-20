@@ -81,6 +81,6 @@ Celebrity Fanalyzer is to be developed at a cost of approximately $100,000, self
 * Project structure
 
 ## FAQ
-![Test Image](gs://dev-celebrityfanalyzer.appspot.com/images/entry-generations_Final.jpg1669349552890)
+![Test Image](https://yho533.p3cdn1.secureserver.net/wp-content/uploads/2022/12/Final-Image-_-Signature-1-1.jpg)
 
 [Comming soon]
