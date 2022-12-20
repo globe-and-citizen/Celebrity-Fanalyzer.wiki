@@ -80,6 +80,9 @@ Celebrity Fanalyzer is to be developed at a cost of approximately $100,000, self
 * Figma design
 * Project structure
 
+## Figma link
+https://www.figma.com/proto/QhLrjceQDns5TDt7JzUpUE/Anthrogram-Wireframe?node-id=1330%3A6397&scaling=scale-down&page-id=1330%3A5888&starting-point-node-id=1330%3A6260&show-proto-sidebar=1
+
 ## FAQ
 ![Test Image](https://yho533.p3cdn1.secureserver.net/wp-content/uploads/2022/12/Final-Image-_-Signature-1-1.jpg)
 
