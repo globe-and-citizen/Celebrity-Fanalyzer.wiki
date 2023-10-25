@@ -105,3 +105,8 @@ When we introduce breaking change or we want to remove a property from the respo
 http://www.example.com/api/v2/products
 http://api.example.com/v2/products
 ```
+
+
+# References
+
+https://www.freecodecamp.org/news/how-to-version-a-rest-api/
