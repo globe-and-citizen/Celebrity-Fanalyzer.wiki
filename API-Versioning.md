@@ -1,6 +1,6 @@
 # API versioning
 
-At Globe & Citizen we build API for our clients by following this best practices :
+APIs at Globe & Citizen are build with best practices in mind. Tips and suggestions:
 
 **Semver (Semantic Versioning)**: Follow a versioning scheme like Semantic Versioning (Semver) to clearly indicate the nature of changes in each version (e.g., major, minor, patch).
 
@@ -33,11 +33,11 @@ API versioning is essential for long-term API management and ensuring a smooth e
 So how do we version our APIs ?
 
 ## Effective change management principles
-In addition to our best practices, we are following this Effective change management principles  to avoid breaking change.
+In addition to our best practices, we are following these change management principles to avoid breaking changes.
 
 - Continue support for existing properties/endpoints : This principle emphasizes the importance of backward compatibility. It means that once you've introduced an endpoint or property in your API, you should aim to maintain and support it for as long as possible. Existing clients relying on these elements should not face disruptions due to changes.
-- Add new properties/endpoints rather than changing existing ones : This principle aligns with the idea of backward compatibility and non-breaking changes. When you need to introduce new features, properties, or endpoints, it's often better to create new ones rather than modifying existing ones. This approach ensures that clients who rely on the existing elements won't be adversely affected.
-- Thoughtfully sunset obsolete properties/endpoints : This principle acknowledges that there will come a time when certain properties or endpoints become obsolete or are no longer needed. When this happens, it's essential to plan a deprecation and sunset strategy thoughtfully. Communicate this process to users, provide alternatives, and give them ample time to transition.
+- Add new properties/endpoints rather than changing existing ones: This principle aligns with the idea of backward compatibility and non-breaking changes. When you need to introduce new features, properties, or endpoints, it's often better to create new ones rather than modifying existing ones. This approach ensures that clients who rely on the existing elements won't be adversely affected.
+- Thoughtfully sunset obsolete properties/endpoints: This principle acknowledges that there will come a time when certain properties or endpoints become obsolete or are no longer needed. When this happens, it's essential to plan a deprecation and sunset strategy thoughtfully. Communicate this process to users, provide alternatives, and give them ample time to transition.
 
 ## API Change Management
 
